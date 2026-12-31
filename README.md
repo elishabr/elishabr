@@ -5,6 +5,6 @@
   </picture>
 </a>
 
-Python · C · Rust
+C · Python · Rust
 
 [![Telegram](https://img.shields.io/badge/Telegram-@Bbb2003-blue)](https://t.me/Bbb2003)
