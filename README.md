@@ -1,5 +1,5 @@
 # Привет, я elishabr
 
-C++ · C · JavaScript
+Python · C · Rust
 
 [![Telegram](https://img.shields.io/badge/Telegram-@Bbb2003-blue)](https://t.me/Bbb2003)
